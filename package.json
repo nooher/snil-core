@@ -1,0 +1,46 @@
+{
+  "name": "@laetoli/snil",
+  "version": "0.1.0",
+  "description": "Embeddable engine for SNIL — the sovereign Kiswahili programming language. Tokenize, parse, run, and compile SNIL to Python or JavaScript. Zero runtime deps, offline, deterministic. By Laetoli (T) Limited.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "src", "examples"],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "snil",
+    "swahili",
+    "kiswahili",
+    "programming-language",
+    "interpreter",
+    "compiler",
+    "transpiler",
+    "tanzania",
+    "laetoli",
+    "sovereign"
+  ],
+  "author": "Laetoli (T) Limited",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nooher/snil-core.git"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "typescript": "~5.9.2",
+    "vitest": "^2.1.9"
+  }
+}
